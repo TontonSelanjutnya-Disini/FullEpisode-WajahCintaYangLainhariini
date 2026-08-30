@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wajah Cinta Yang Lain Hari Ini</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #101010;
+      color: #fff;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      height: 52px;
+      background: #171717;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 8%;
+    }
+
+    .logo {
+      color: #fdfcfd;
+      font-size: 20px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .nav-menu {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-menu a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 12px;
+    }
+
+    .nav-menu a:hover {
+      color: #3520ff;
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 368px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(90deg, rgba(0,0,0,.92) 0%, rgba(0,0,0,.70) 35%, rgba(0,0,0,.40) 100%),
+        linear-gradient(rgba(0,0,0,.25), rgba(0,0,0,.45)),
+        url("banner.webp");
+      background-size: cover;
+      background-position: center;
+    }
+
+    .hero-content {
+      width: 84%;
+      max-width: 1500px;
+      margin: auto;
+    }
+
+    .hero h1 {
+      font-size: 45px;
+      margin-bottom: 14px;
+    }
+
+    .hero p {
+      max-width: 490px;
+      font-size: 13px;
+      line-height: 1.7;
+      margin-bottom: 22px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #2812ff;
+      color: white;
+      text-decoration: none;
+      padding: 11px 22px;
+      border-radius: 4px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background: #1900d9;
+    }
+
+    /* EPISODES */
+    .episodes {
+      width: 84%;
+      max-width: 1500px;
+      margin: 36px auto 60px;
+    }
+
+    .episodes h2 {
+      font-size: 21px;
+      margin-bottom: 21px;
+    }
+
+    .episode-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 16px;
+    }
+
+    .card {
+      background: #1d1d1d;
+      border-radius: 6px;
+      overflow: hidden;
+      position: relative;
+      transition: .2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      background: #242424;
+    }
+
+    .image-wrap {
+      position: relative;
+      aspect-ratio: 16 / 11;
+      overflow: hidden;
+      background: #333;
+    }
+
+    .image-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .new-label {
+      position: absolute;
+      top: 7px;
+      left: 10px;
+      background: #ff1111;
+      color: white;
+      padding: 4px 8px;
+      border-radius: 3px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .card-info {
+      padding: 13px 12px 12px;
+    }
+
+    .card-info h3 {
+      font-size: 15px;
+      margin-bottom: 7px;
+    }
+
+    .channel {
+      color: #ddd;
+      font-size: 11px;
+      margin-bottom: 7px;
+    }
+
+    .full-part {
+      color: #ffd900;
+      font-size: 11px;
+      font-weight: 500;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 1100px) {
+      .episode-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 650px) {
+      .navbar {
+        height: auto;
+        padding: 15px 5%;
+        align-items: flex-start;
+        gap: 15px;
+      }
+
+      .logo {
+        font-size: 20px;
+      }
+
+      .nav-menu {
+        gap: 12px;
+      }
+
+      .nav-menu a {
+        font-size: 10px;
+      }
+
+      .hero {
+        min-height: 330px;
+      }
+
+      .hero-content,
+      .episodes {
+        width: 90%;
+      }
+
+      .hero h1 {
+        font-size: 30px;
+      }
+
+      .hero p {
+        font-size: 12px;
+        max-width: 100%;
+      }
+
+      .episode-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+
+      .episodes {
+        margin-top: 28px;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .episode-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <a href="#" class="logo">Wajah Cinta Yang Lain Hari Ini</a>
+
+    <ul class="nav-menu">
+      <li><a href="#">Home</a></li>
+      <li><a href="#series">Series</a></li>
+      <li><a href="#genre">Genre</a></li>
+      <li><a href="#tentang">Tentang</a></li>
+    </ul>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Wajah Cinta Yang Lain</h1>
+      <p>
+        Temukan berbagai episode dari sinetron Wajah Cinta Yang Lain.
+        Full Episode tanpa berpart2!
+      </p>
+      <a href="#series" class="btn">Lihat Episode</a>
+    </div>
+  </section>
+
+  <!-- EPISODES -->
+  <main class="episodes" id="series">
+    <h2>Episode Terikat Janji</h2>
+
+    <div class="episode-grid">
+
+      <article class="card">
+        <div class="image-wrap">
+          <img src="wcyl.webp" alt="Episode 146">
+          <span class="new-label">NEW</span>
+        </div>
+        <div class="card-info">
+          <h3>Episode 57</h3>
+          <div class="channel">SCTV</div>
+          <div class="full-part">Full Part</div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="image-wrap">
+          <img src="wcyl2.webp" alt="Episode 145">
+        </div>
+        <div class="card-info">
+          <h3>Episode 56</h3>
+          <div class="channel">SCTV</div>
+          <div class="full-part">Full Part</div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="image-wrap">
+          <img src="wcyl3.webp" alt="Episode 144">
+        </div>
+        <div class="card-info">
+          <h3>Episode 55</h3>
+          <div class="channel">SCTV</div>
+          <div class="full-part">Full Part</div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="image-wrap">
+          <img src="wcyl4.webp" alt="Episode 143">
+        </div>
+        <div class="card-info">
+          <h3>Episode 54</h3>
+          <div class="channel">SCTV</div>
+          <div class="full-part">Full Part</div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="image-wrap">
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=600&q=80" alt="Episode 142">
+        </div>
+        <div class="card-info">
+          <h3>Episode 142</h3>
+          <div class="channel">RCTI</div>
+          <div class="full-part">Full Part</div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="image-wrap">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=600&q=80" alt="Episode 141">
+        </div>
+        <div class="card-info">
+          <h3>Episode 141</h3>
+          <div class="channel">RCTI</div>
+          <div class="full-part">Full Part</div>
+        </div>
+      </article>
+
+    </div>
+
+    
+  </main>
+
+</body>
+</html>
